@@ -21,3 +21,5 @@ print(men_stepped_on_the_moon)
 
 
 ## Result
+Thus, the Python program to read and print a string using the input() and print() functions was successfully implemented.
+
