@@ -47,3 +47,8 @@ print("d:",d)
 
 
 ## Result
+Thus, the Python program to evaluate boolean and arithmetic expressions using True and False was successfully executed and the desired output was obtained.
+
+
+
+
